@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: certify-chain-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm run server
+    envVars:
+      - key: RPC_URL
+        value: https://sepolia.infura.io/v3/71b3879987b3454e81f77c0e92f6775d
+      - key: PRIVATE_KEY
+        sync: false
+      - key: CONTRACT_ADDRESS
+        value: 0x9A4385843118Be82a8a021B8cf52Ce5ACb86f1D8
+      - key: PORT
+        value: 5000
